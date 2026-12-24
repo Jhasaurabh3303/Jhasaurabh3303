@@ -22,7 +22,6 @@ I'm a computer science professional at the beginning of my career in business an
 | Project | Focus |
 | :--- | :--- |
 | [TarkDock Technologies](https://tarkdock-technologies.netlify.app/) | Technology agency website with service pages and enquiry workflows. |
-| [Nirvaa](https://github.com/Jhasaurabh3303/nirvaa) | Early-access landing page for a health-records product, with a waitlist. |
 | [Jha Ji Commercial Properties](https://github.com/Jhasaurabh3303/jha-ji-commercial-properties) | Responsive commercial-property website with gallery, facilities and contact sections. |
 
 ### Tools & technologies
