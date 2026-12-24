@@ -24,7 +24,6 @@ I'm a computer science professional at the beginning of my career in business an
 | [TarkDock Technologies](https://tarkdock-technologies.netlify.app/) | Technology agency website with service pages and enquiry workflows. |
 | [Nirvaa](https://github.com/Jhasaurabh3303/nirvaa) | Early-access landing page for a health-records product, with a waitlist. |
 | [Jha Ji Commercial Properties](https://github.com/Jhasaurabh3303/jha-ji-commercial-properties) | Responsive commercial-property website with gallery, facilities and contact sections. |
-| [CineVault](https://github.com/Jhasaurabh3303/cinevault) | Movie discovery application built with React and an external movie-data API. |
 
 ### Tools & technologies
 
